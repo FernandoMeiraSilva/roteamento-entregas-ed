@@ -7,7 +7,7 @@ O projeto resolve um problema de roteamento de entregas urbanas para uma empresa
 Desenvolver um sistema funcional capaz de simular a distribuição real de entregas, gerenciando o fluxo contínuo de pedidos e o status dos entregadores através da aplicação prática de Estruturas de Dados.
 
 ## 💻 Tecnologias Utilizadas
-* **Linguagem:** Python 3
+* **Linguagem:** Python 3.
 * **Estruturas de Dados:** Fila (FIFO) e Pilha (LIFO) implementadas nativamente.
 
 ## ⚙️ Instruções de Execução
